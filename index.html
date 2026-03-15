@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Playrok Clone</title>
+    <style>
+        /* CSS-ni shu yerga joyladim, ulanishda muammo bo'lmasligi uchun */
+        body {
+            background-color: #0f1111;
+            color: white;
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding-top: 80px;
+        }
+
+        .navbar {
+            position: fixed;
+            top: 0;
+            width: 100%;
+            height: 70px;
+            background-color: #1a1d1d;
+            display: flex;
+            justify-content: space-around;
+            align-items: center;
+            border-bottom: 1px solid #333;
+            z-index: 1000;
+        }
+
+        .logo { color: #ff4500; font-weight: bold; font-size: 22px; }
+
+        .search-box input {
+            width: 250px;
+            padding: 8px;
+            border-radius: 20px;
+            border: 1px solid #444;
+            background: #000;
+            color: white;
+        }
+
+        .nav-links a { color: white; text-decoration: none; margin-left: 15px; }
+        .login-btn { background: #ff4500; padding: 5px 15px; border-radius: 5px; }
+
+        main {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            padding: 20px;
+        }
+
+        .card {
+            background-color: #1a1d1d;
+            width: 250px;
+            border-radius: 12px;
+            border: 1px solid #333;
+            overflow: hidden;
+            text-align: center;
+            padding-bottom: 15px;
+        }
+
+        .card-img { width: 100%; height: 140px; object-fit: cover; }
+        .price { color: #00ff88; font-weight: bold; font-size: 18px; }
+
+        button {
+            background-color: #ff4500;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: bold;
+            width: 80%;
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">PLAYROK</div>
+        <div class="search-box">
+            <input type="text" placeholder="Qidirish...">
+        </div>
+        <div class="nav-links">
+            <a href="#">Sotish</a>
+            <a href="#" class="login-btn">Kirish</a>
+        </div>
+    </nav>
+
+    <h1 style="text-align: center;">Playrok Marketpleys</h1>
+
+    <main>
+        <div class="card">
+            <img src="https://i.ytimg.com/vi/uCdS4itM_X8/maxresdefault.jpg" class="card-img">
+            <h3>PUBG Akkaunt</h3>
+            <p class="price">100,000 so'm</p>
+            <button>Sotib olish</button>
+        </div>
+
+        <div class="card">
+            <img src="https://m.media-amazon.com/images/I/719Fid9pSXL.png" class="card-img">
+            <h3>Free Fire</h3>
+            <p class="price">85,000 so'm</p>
+            <button>Sotib olish</button>
+        </div>
+    </main>
+
+</body>
+</html>
+<div id="buyModal" class="modal">
+    <div class="modal-content">
+        <h3>Sotib olishni tasdiqlang</h3>
+        <p>Telegram raqamingizni qoldiring, sotuvchi siz bilan bog'lanadi:</p>
+        <input type="text" placeholder="+998 90 123 45 67" id="userPhone">
+        <br><br>
+        <button onclick="sendOrder()">Yuborish</button>
+        <button onclick="closeModal()" style="background: gray;">Yopish</button>
+    </div>
+</div>
